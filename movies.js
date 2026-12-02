@@ -50,29 +50,6 @@ if (searchForm) {
         }
     });
 }
-
-
-
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Other</title>
-  </head>  
-<body>
-  <form id="searchForm">
-    <input type="text" id="movieSearch"
-           placeholder="Enter movie name">
-
-    <button type="submit">Search</button>
-</form>
-
-<div id="searchResults"></div>
-
-<script src="js/config.js"></script>
-<script src="js/movies.js"></script>
-</body>
   
   
 

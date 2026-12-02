@@ -1,0 +1,7 @@
+#searchForm {
+    padding: 10px;
+    background-color: #000000;  /* dark green team vibe */
+    box-shadow: 0 10px 20px;
+    position: sticky;    /* makes it sticky */
+    z-index: 100;        /* keeps it above other content */
+}

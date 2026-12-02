@@ -4,4 +4,17 @@
     box-shadow: 0 10px 20px;
     position: sticky;    /* makes it sticky */
     z-index: 100;        /* keeps it above other content */
+
+    display: flex;
+    gap: 10px;                 /* space between input and button */
+    align-items: center;
+    justify-content: center;
+}
+
+#movieSearch {
+    flex: auto;                   /* grow to fill */
+    max-width: 750px;          /* caps da wideness so not too wide */
+    padding: 10px 15px;
+    color: white;
+    background-color: #1b1a21;
 }

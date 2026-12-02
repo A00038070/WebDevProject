@@ -50,7 +50,3 @@ if (searchForm) {
         }
     });
 }
-  
-  
-
-</html>

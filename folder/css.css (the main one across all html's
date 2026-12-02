@@ -1,0 +1,71 @@
+/* this is the main css across all html */
+
+* { /* This is the universal selector */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} 
+
+header {
+    font-family: monospace;
+}
+
+body {
+    background-color: darkseagreen;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+.logo1 {
+    background-image: url("../images/space.png");  /* extension matches */
+    background-size: cover;       /* Makes image fill the space */
+    background-position: center;  /* Centers the image */
+    background-color: #1e3c2c;      /* In case image doesnt load this is the fallback colour */
+    height: 40vh;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.logo2 {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    max-width: 80%;
+}
+
+.topnav {
+    background-color: #000000;  /* dark green team vibe */
+    box-shadow: 0 10px 20px rgba(0,0,0,5);
+    position: sticky;    /* makes it sticky */
+    z-index: 100;        /* keeps it above other content */
+}
+
+.linknav {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.linknav li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 0.5rem 0.5rem;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.linknav a:hover {
+    background-color: #576fa3;
+    border-radius: 8px;
+}

@@ -18,3 +18,12 @@
     color: white;
     background-color: #1b1a21;
 }
+
+#button{
+    padding: .5em 3em;
+    border-radius: 8px;
+    background-color: #333; 
+    font-family: 'courier new' Courier , monospace;
+    color: white;
+    font-size: .8em
+}

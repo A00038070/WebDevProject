@@ -1,42 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-      
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- for phone sizing -->
-    <title>HomePage</title>
-    <link rel="stylesheet" href="css/css.css"/>
-    <link rel="stylesheet" href="css/about.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us</title>
+    <link rel="stylesheet" href="css/css.css" />
+    <link rel="stylesheet" href="css/index_2.css" />
   </head>
   <body>
-      
+    <header>
+      <div class="backphoto">
+        <div class="toptext">
+          <h1>About Us</h1>
+          <p>Learn about the team and project behind this movie catalogue.</p>
+        </div>
+      </div>
+    </header>
+
     <nav class="topnav">
-      <div class="burger-menu" id="burgerMenu">  <!-- this is for the mobil interfsce shaping, but it's useless for now. -->
-          <div class="burger-line"></div>
-          <div class="burger-line"></div>
-          <div class="burger-line"></div>
-      </div> <!-- up to here -->
+      <div class="burger-menu" id="burgerMenu">
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+      </div>
       <ul class="linknav">
-        <li><a href="Index.html">Home</a></li>
+        <li><a href="index.html">Home</a></li>
         <li><a href="search.html">Search</a></li>
         <li><a href="reviews.html">Reviews</a></li>
         <li><a href="watchlist.html">Watchlist</a></li>
-        <li><a href="about.html">About</a></li>
         <li><a href="discover.html">Discover</a></li>
-        <li><a href="comparison.html">Comparison</a></li>
+        <li><a href="about.html">About</a></li>
       </ul>
     </nav>
-      
-      <hr>
-      <p>This is a movie watchlist site. You can search for a moive, see 
-      the reviews, see what's popular and top rated, and saved movies to your watchlist
-      Your lists stay saved in your browser, so they're still there when you come back
-      </p>
-      <hr>
 
-      
-      <p></p>
-      
-      
-    </body>
+    <main class="MainIndexClass">
+      <section class="lefttext">
+        <div class="welcomebox">
+          <h2>About This Project</h2>
+          <br>
+          <p>This awesome and amazing project was created from the team effort of Kenan &amp; Abdelrahman. They felt no a single struggle through the entire process and are trhe best coding maestros of all time. This website calls it's movie information from the TMDB API database. This website includes all things you'd expect from a website, like HTML, CSS, JavaScript, and jQuery.</p>
+          <br>
+        </div>
+        <div class="linkbox">
+          <img src="images/building.png" alt="Campus building where this web project was developed" class="aboutPhoto" />
+        </div>
+      </section>
+    </main>
+    <br>
+    <footer>
+      <div class="footerContent">
+        <p>&copy; 2026-2126.<br>Website by Kenan &amp; Abdelrahman</p>
+      </div>
+    </footer>
+  </body>
 </html>

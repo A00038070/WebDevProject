@@ -4,7 +4,6 @@
     box-shadow: 0 10px 20px;
     position: sticky;    /* makes it sticky */
     z-index: 100;        /* keeps it above other content */
-
     display: flex;
     gap: 10px;                 /* space between input and button */
     align-items: center;
@@ -19,11 +18,15 @@
     background-color: #1b1a21;
 }
 
-#button{
+#button {
     padding: .5em 3em;
-    border-radius: 8px;
     background-color: #333; 
     font-family: 'courier new' Courier , monospace;
     color: white;
     font-size: .8em
 }
+
+
+/* border-radius: 8px; 
+ USE THIS FOR @Media
+*/

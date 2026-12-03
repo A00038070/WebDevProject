@@ -11,18 +11,18 @@ header {
 }
 
 body {
-    background-color: darkseagreen;
+    background-color: #aabcdb;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
     font-family: monospace;
 }
 
-.logo1 {
+.backphoto {
     background-image: url("../images/space.png");  /* extension matches */
     background-size: cover;       /* Makes image fill the space */
     background-position: center;  /* Centers the image */
-    background-color: #1e3c2c;      /* In case image doesnt load this is the fallback colour */
+    background-color: #00092f;      /* In case image doesnt load this is the fallback colour */
     height: 40vh;
     min-height: 100px;
     display: flex;
@@ -33,7 +33,7 @@ body {
     position: relative;
 }
 
-.logo2 {
+.toptext {
     position: relative;
     z-index: 2;
     padding: 20px;
@@ -42,7 +42,7 @@ body {
 
 .topnav {
     background-color: #000000;  /* dark green team vibe */
-    box-shadow: 0 10px 20px rgba(0,0,0,5);
+    box-shadow: 0 10px 20px;
     position: sticky;    /* makes it sticky */
     z-index: 100;        /* keeps it above other content */
 }
@@ -56,7 +56,7 @@ body {
 }
 
 .linknav li a {
-    color: white;
+    color: #aabcdb;
     text-decoration: none;
     font-size: 1.2rem;
     font-weight: bold;

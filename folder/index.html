@@ -3,37 +3,74 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>HomePage</title>
-    <link rel="stylesheet" href="css/css.css"/>
-    <link rel="stylesheet" href="css/home.css"/>
+    <title>Home - Movie Catalogue</title>
+    <link rel="stylesheet" href="css/css.css" />
+    <link rel="stylesheet" href="css/index.css" />
   </head>
   <body>
     <header>
-            <div class="backphoto">
-                <div class="toptext">
-                    <h1>Movie Catalogue Dashboard</h1>
-                    <p>[insert later]</p>
-                </div>
-            </div>   
-      </header>
+      <div class="backphoto">
+        <div class="toptext">
+          <h1>Movies Website</h1>
+          <p>Browse, rate, and organize your favourite films</p>
+        </div>
+      </div>
+    </header>
+
     <nav class="topnav">
-     <!-- <div class="burger-menu" id="burgerMenu"> 
-          <div class="burger-line"></div>
-          <div class="burger-line"></div>
-          <div class="burger-line"></div>
-      </div>                                   work-in-progress --> 
       <ul class="linknav">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="search.html">Search</a></li>
-        <li><a href="reviews.html">Reviews</a></li>
-        <li><a href="watchlist.html">Watchlist</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="discover.html">Discover</a></li>
-        <li><a href="comparison.html">Comparison</a></li>
+        <li><a href="Index.html">Home</a></li>
+        <li><a href="Search.html">Search</a></li>
+        <li><a href="Discover.html">Discover</a></li>
+        <li><a href="Watchlist.html">Watchlist</a></li>
+        <li><a href="Reviews.html">Reviews</a></li>
+        <li><a href="Comparison.html">Comparison</a></li>
+        <li><a href="About.html">About</a></li>
       </ul>
     </nav>
-    <h1></h1>
-    <div id="featuredMovie"></div>
+
+    <main class="MainIndexClass">
+      <!-- Left side: Welcome box + page description cards -->
+      <section class="lefttext">
+        <div class="welcome-box">
+          <h2>The Greatest Movie Catalogue of all time.</h2>
+          <p>You can explore new releases, search thousands of titles, save films to your personal watchlist, and compare your favourites. We own every piece of fictional media by the way.</p>
+        </div>
+
+        <div class="linkbox">
+          <a href="Discover.html" class="RectangleOfText">
+            <h3>Popular Now!</h3>
+            <p>Browse the films that are currently popular in the box office.</p>
+          </a>
+          <a href="Watchlist.html" class="RectangleOfText">
+            <h3>Your Personal Watchlist</h3>
+            <p>rummage through the films that you plan to watch next. Increase the backlog.</p>
+          </a>
+          <a href="Search.html" class="RectangleOfText">
+            <h3>Search movies by name.</h3>
+            <p>Look up any movie and either add it to your watchlis or review it.</p>
+          </a>
+          <a href="Comparison.html" class="RectangleOfText">
+            <h3>Comparison Showdown</h3>
+            <p>Two random films are selecrted and you must choose your preference.</p>
+          </a>
+          <a href="About.html" class="RectangleOfText">
+            <h3>About Us</h3>
+            <p>Learn about some details behind this site.</p>
+          </a>
+        </div>
+      </section>
+
+      <!-- Right side: Previous, featured, and next recently released movie -->
+      <section class="rightfilms">
+        <div class="filmWrapper">
+          <div id="prevMovie" class="miniPreview"></div>
+          <div id="featuredMovie"></div>
+          <div id="nextMovie" class="miniPreview"></div>
+        </div>
+      </section>
+    </main>
+
     <script src="js/config.js"></script>
     <script src="js/movies.js"></script>
   </body>

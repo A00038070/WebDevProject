@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discover</title>
+    <link rel="stylesheet" href="css/css.css" />
+    <link rel="stylesheet" href="css/discover.css" />
+  </head>
+  <body>
+    <header>
+      <div class="backphoto">
+        <div class="toptext">
+          <h1>Discovery Board</h1>
+          <p>See currently trending movies, all-time top-rated films, and picks by genre.</p>
+        </div>
+      </div>
+    </header>
+
+    <nav class="topnav">
+      <div class="burger-menu" id="burgerMenu">
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+      </div>
+      <ul class="linknav">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="search.html">Search</a></li>
+        <li><a href="reviews.html">Reviews</a></li>
+        <li><a href="watchlist.html">Watchlist</a></li>
+        <li><a href="discover.html">Discover</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+
+    <main class="grid">
+      <section class="colum columPopular">
+        <h2>Popular</h2>
+        <div id="popularMovies" class="Dlist"></div>
+      </section>
+
+      <section class="colum columBest">
+        <h2>Top Rated</h2>
+        <div id="topRatedMovies" class="Dlist"></div>
+      </section>
+
+      <section class="colum columGenre">
+        <h2>By Genre</h2>
+        <div class="pickGenre">
+          <label for="genreSelect">Choose a Genre:</label>
+          <select id="genreSelect">
+            <option value="28">Action</option>
+            <option value="35">Comedy</option>
+            <option value="18">Drama</option>
+            <option value="27">Horror</option>
+            <option value="878">Sci-Fi</option>
+            <option value="16">Animation</option>
+          </select>
+        </div>
+        <div id="genreMovies" class="Dlist"></div>
+      </section>
+    </main>
+
+    <script src="js/config.js"></script>
+    <script src="js/movies.js"></script>
+  </body>
+</html>

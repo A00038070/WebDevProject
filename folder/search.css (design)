@@ -1,10 +1,12 @@
 #searchForm {
     padding: 10px;
-    background-color: #000000;  /* dark green team vibe */
+    background-color: #000000;
     box-shadow: 0 10px 20px;
     position: sticky;    /* makes it sticky */
-    z-index: 100;        /* keeps it above other content */
+    top: 56px;           /* sticks below the topnav bar */
+    z-index: 90;         /* keeps it above other content */
     display: flex;
+    flex-wrap: wrap;
     gap: 10px;                 /* space between input and button */
     align-items: center;
     justify-content: center;
@@ -26,6 +28,118 @@
     font-size: .8em
 }
 
+.searchError {
+    width: 100%;
+    text-align: center;
+    color: #ff9999;
+    font-size: 0.9rem;
+}
+
+.search-page {
+    max-width: 1400px;
+    margin: 25px auto;
+    padding: 0 20px;
+}
+
+#searchResults {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    padding: 20px;
+    align-items: start;
+}
+
+.movieFrame {
+    background-color: #3b3869;
+    color: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    padding: 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.movieFrame img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border: 1px solid #ffffff;
+}
+
+.movieFrame h3 {
+    font-size: 1rem;
+}
+
+.movieFrame p {
+    font-size: 0.9rem;
+}
+
+.movieFrame button {
+    padding: 6px 10px;
+    background-color: #aabcdb;
+    color: #0b0e26;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.movieFrame button:hover {
+    background-color: #ffffff;
+}
+
+.NOmoviesfound {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 40px 20px;
+    gap: 16px;
+}
+
+.NOmoviesfound p {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #0b0e26;
+}
+
+.NOmoviesfound img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+    display: block;
+}
+
+@media (max-width: 600px) {
+    #searchForm {
+        top: 44px;
+        padding: 8px;
+    }
+
+    #movieSearch {
+        width: 100%;
+        padding: 8px 10px;
+    }
+
+    #button {
+        width: 100%;
+        padding: 8px 12px;
+    }
+
+    #searchResults {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .movieFrame img {
+        height: 180px;
+    }
+}
 
 /* border-radius: 8px; 
  USE THIS FOR @Media

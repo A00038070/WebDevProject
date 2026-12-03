@@ -4,10 +4,22 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-} 
+}
 
 header {
     font-family: monospace;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    font-size: large;
+}
+
+.footerContent p {
+    margin: 20px;
 }
 
 body {
@@ -18,11 +30,15 @@ body {
     font-family: monospace;
 }
 
+h1 { /* size of the font, did you know?*/
+    font-size: 36px;
+}
+
 .backphoto {
-    background-image: url("../images/space.png");  /* extension matches */
-    background-size: cover;       /* Makes image fill the space */
-    background-position: center;  /* Centers the image */
-    background-color: #00092f;      /* In case image doesnt load this is the fallback colour */
+    background-image: url("../images/space.png");
+    background-size: cover; /* image fills space */
+    background-position: center;
+    background-color: #00092f;
     height: 40vh;
     min-height: 100px;
     display: flex;
@@ -41,10 +57,11 @@ body {
 }
 
 .topnav {
-    background-color: #000000;  /* dark green team vibe */
+    background-color: #000000;
     box-shadow: 0 10px 20px;
-    position: sticky;    /* makes it sticky */
-    z-index: 100;        /* keeps it above other content */
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .linknav {
@@ -68,4 +85,39 @@ body {
 .linknav a:hover {
     background-color: #576fa3;
     border-radius: 8px;
+}
+
+.aboutPhoto {
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    display: block;
+    margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+    }
+    .backphoto {
+        height: 26vh;
+    }
+    .toptext {
+        max-width: 95%;
+        padding: 12px;
+    }
+    .linknav {
+        padding: 10px 6px;
+        gap: 4px;
+    }
+    .linknav li a {
+        font-size: 0.9rem;
+        padding: 0.35rem 0.4rem;
+    }
+    footer {
+        padding: 1.2rem;
+        font-size: 0.9rem;
+    }
 }

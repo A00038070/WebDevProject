@@ -4,36 +4,70 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>YourReviews</title>
-    <link rel="stylesheet" href="css/css.css"/>
-    <link rel="stylesheet" href="css/review.css"/>
+    <link rel="stylesheet" href="css/css.css" />
+    <link rel="stylesheet" href="css/reviews.css" />
   </head>
   <body>
     <header>
-            <div class="backphoto">
-                <div class="toptext">
-                    <h1>Movie Catalogue Dashboard</h1>
-                    <p>[insert later]</p>
-                </div>
-            </div>   
-      </header>
+      <div class="backphoto">
+        <div class="toptext">
+          <h1>Your Reviews</h1>
+          <p>A full catalogue of all the ratings and reviews you've done.</p>
+        </div>
+      </div>
+    </header>
+
     <nav class="topnav">
       <div class="burger-menu" id="burgerMenu">
-          <div class="burger-line"></div>
-          <div class="burger-line"></div>
-          <div class="burger-line"></div>
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
+        <div class="burger-line"></div>
       </div>
       <ul class="linknav">
         <li><a href="index.html">Home</a></li>
         <li><a href="search.html">Search</a></li>
         <li><a href="reviews.html">Reviews</a></li>
         <li><a href="watchlist.html">Watchlist</a></li>
-        <li><a href="about.html">About</a></li>
         <li><a href="discover.html">Discover</a></li>
-        <li><a href="comparison.html">Comparison</a></li>
+        <li><a href="about.html">About</a></li>
       </ul>
     </nav>
-    <h2>My Reviews</h2>
-    <div id="reviewsContainer"></div>
+
+    <main class="reviewPage">
+      <form id="reviewForm" class="reviewFormBox">
+        <h2>Add a Movie Review</h2>
+
+        <div class="formRow">
+          <label for="reviewTitle">Movie Title (Text):</label>
+          <input type="text" id="reviewTitle" name="reviewTitle" placeholder="Enter movie title" />
+        </div>
+
+        <div class="formRow">
+          <label for="reviewRating">Rating out of 5 (Select):</label>
+          <select id="reviewRating" name="reviewRating">
+            <option value="5">5 Stars</option>
+            <option value="4">4 Stars</option>
+            <option value="3">3 Stars</option>
+            <option value="2">2 Stars</option>
+            <option value="1">1 Star</option>
+          </select>
+        </div>
+
+        <div class="formRow">
+          <span>Watch Status (Radio):</span>
+          <label><input type="radio" name="watchStatus" value="Watched" checked /> Watched</label>
+          <label><input type="radio" name="watchStatus" value="Rewatched" /> Rewatched</label>
+          <label><input type="checkbox" id="reviewRecommend" name="reviewRecommend" /> Recommend to others (Checkbox)</label>
+          <label for="reviewComment">Review Notes (Textarea):</label>
+          <textarea id="reviewComment" name="reviewComment" rows="3" placeholder="Write your thoughts..."></textarea>
+        </div>
+
+        <button type="submit" id="reviewSubmitBtn">Save Review</button>
+      </form>
+
+      <div id="reviewsContainer"></div>
+    </main>
+
     <script src="js/config.js"></script>
     <script src="js/movies.js"></script>
   </body>

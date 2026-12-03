@@ -1,0 +1,9 @@
+#featuredMovie {
+    min-height: 440px;
+}
+
+#featuredMovie .movieFrame img {
+    width: 250px;
+    height: 375px;
+    object-fit: cover;
+}

@@ -1,9 +1,121 @@
-#featuredMovie {
-    min-height: 440px;
+* { /* This is the universal selector */
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-#featuredMovie .movieFrame img {
-    width: 250px;
-    height: 375px;
-    object-fit: cover;
+header {
+    font-family: monospace;
+}
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    font-size: large;
+}
+
+.footerContent p {
+    margin: 20px;
+}
+
+body {
+    background-color: #aabcdb;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: monospace;
+}
+
+h1 { /* size of the font, did you know?*/
+    font-size: 36px;
+}
+
+.backphoto {
+    background-image: url("../images/space.png");
+    background-size: cover; /* image fills space */
+    background-position: center;
+    background-color: #00092f;
+    height: 40vh;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+
+.toptext {
+    position: relative;
+    z-index: 2;
+    padding: 20px;
+    max-width: 80%;
+}
+
+.topnav {
+    background-color: #000000;
+    box-shadow: 0 10px 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.linknav {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.linknav li a {
+    color: #aabcdb;
+    text-decoration: none;
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 0.5rem 0.5rem;
+    transition: 0.3s;
+    display: inline-block;
+}
+
+.linknav a:hover {
+    background-color: #576fa3;
+    border-radius: 8px;
+}
+
+.aboutPhoto {
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    display: block;
+    margin: 0 auto;
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 24px;
+    }
+    .backphoto {
+        height: 26vh;
+    }
+    .toptext {
+        max-width: 95%;
+        padding: 12px;
+    }
+    .linknav {
+        padding: 10px 6px;
+        gap: 4px;
+    }
+    .linknav li a {
+        font-size: 0.9rem;
+        padding: 0.35rem 0.4rem;
+    }
+    footer {
+        padding: 1.2rem;
+        font-size: 0.9rem;
+    }
 }

@@ -266,7 +266,7 @@ function renderReviews() {
     }
 }
 
-// HOME PAGE: Cycle through recently released movies ("/movie/now_playing")
+// HOME PAGE: Cycles through recently released movies ("/movie/now_playing")
 function setupHomeFeaturedMovie() {
     const featuredContainer = document.getElementById("featuredMovie");
     if (!featuredContainer) {
@@ -288,7 +288,7 @@ function setupHomeFeaturedMovie() {
             setInterval(function() {
                 currentIndex = (currentIndex + 1) % movies.length;
                 showMovies([movies[currentIndex]], "featuredMovie", false);
-            }, 7000);
+            }, 8000);
         })
         .catch(function(error) {
             console.log("Error loading featured movie:", error);

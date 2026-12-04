@@ -1,0 +1,157 @@
+.reviewPage {
+    max-width: 1450px;
+    margin: 10px auto;
+    padding: 15px 25px;
+}
+
+.reviewPage h2 {
+    margin-bottom: 14px;
+    color: #0b0e26;
+    font-size: 1.5rem;
+}
+
+.reviewFormBox {
+    background-color: #161438;
+    color: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    padding: 18px;
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.reviewFormBox h2 {
+    color: #aabcdb;
+    margin-bottom: 4px;
+}
+
+.formRow {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.95rem;
+}
+
+.formRow input[type="text"],
+.formRow select,
+.formRow textarea {
+    padding: 8px 10px;
+    background-color: #1b1a21;
+    color: #ffffff;
+    border: 1px solid #aabcdb;
+    border-radius: 4px;
+    font-family: monospace;
+    font-size: 0.95rem;
+}
+
+.formRow textarea {
+    width: 100%;
+    max-width: 600px;
+}
+
+#reviewSubmitBtn {
+    align-self: flex-start;
+    padding: 9px 16px;
+    background-color: #aabcdb;
+    color: #0b0e26;
+    border: 2px solid #000000;
+    border-radius: 4px;
+    font-family: monospace;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#reviewSubmitBtn:hover {
+    background-color: #ffffff;
+}
+
+#reviewsContainer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+.movieFrame {
+    background-color: #3b3869;
+    color: #ffffff;
+    border: 2px solid #000000;
+    border-radius: 6px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    min-width: 0;
+}
+
+.movieFrame img {
+    width: 100%;
+    max-width: 220px;
+    height: 310px;
+    object-fit: cover;
+    margin: 0 auto;
+    display: block;
+    border: 5px solid #000000;
+}
+
+.movieFrame h3 {
+    font-size: 1.15rem;
+    margin-top: 4px;
+}
+
+.reviewbox {
+    border: 1px solid #aabcdb;
+    border-radius: 4px;
+    padding: 12px;
+    text-align: left;
+    min-height: 85px;
+    line-height: 1.4;
+    font-size: 0.95rem;
+    word-wrap: break-word;
+    background-color: #161438;
+}
+
+.movieFrame button {
+    align-self: center;
+    padding: 8px 14px;
+    background-color: #aabcdb;
+    color: #0b0e26;
+    border: 2px solid #000000;
+    border-radius: 3px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.movieFrame button:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+@media (max-width: 600px) {
+    .reviewPage {
+        padding: 10px 12px;
+    }
+
+    .reviewFormBox {
+        padding: 12px;
+    }
+
+    #reviewSubmitBtn {
+        width: 100%;
+        text-align: center;
+    }
+
+    #reviewsContainer {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .movieFrame img {
+        max-width: 180px;
+        height: 250px;
+    }
+}
